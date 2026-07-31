@@ -3,7 +3,7 @@
     "notes": "Ckhub Admin app v0.0.2",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOW1UL1BoZWlSVFpVRW5Ldzd3T2pIakFQSEM3NEJXZ0tERlBHTThPd0ZsYjVYNFM1K3loNW4wMSsyV25PckgrZlVvTmR2K3djNUxnMjJiTDVSRFZ1Mi9WcW13clQ3d1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1NDIxNTAwCWZpbGU6Q0tIVUIgQWRtaW4gUHJvXzAuMC4yX3g2NC1zZXR1cC5leGUKUmVodmNLVVBteHNqYUZxTlQ5RTIyM1paTU5QOFFPdjVoM0Q5YjhSQUhRaHZvTGZnMlhzb2RnK0JHU0cxRkdRR05SYU9xR0VJdHJBRmxReElUbGh3RFE9PQo=",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOW1UL1BoZWlSVGVGbVpVS0U2YUp6T1Zzbks4Nm16MkRuRmd1RjZGaEt2OXlOK1lRc0ZNN2s4VWV0WnM0MmxVWFlEM3VKdXJXS3NsT3Y3Q0NyVVg3RUxyWnpUREpkZGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1NTEwMzIxCWZpbGU6Q0tIVUIgQWRtaW4gUHJvXzAuMC4yX3g2NC1zZXR1cC5leGUKanIvOUJsd0F6WlZCdFgzZE44OW9qcnl0cDBmT3VRd1MvZWdWR2NRZWNpK0ZxRjBHdnB0bmRuYjlZRmFKY1dtRUJJTXRWMHRTZjlPRGRtaFc4ZGdzRGc9PQo=",
             "url": "https://github.com/ldqntkh/cyberking.adminapp-pro.tauri.release/releases/download/v0.0.2/CKHUB_Admin_Pro_0.0.2_x64-setup.exe"
         }
     }
