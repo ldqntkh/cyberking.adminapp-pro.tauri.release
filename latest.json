@@ -1,10 +1,10 @@
 {
-    "version": "0.0.9",
-    "notes": "Ckhub Admin app v0.0.9",
+    "version": "1.0.0",
+    "notes": "Ckhub Admin app v1.0.0",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOW1UL1BoZWlSVFpubGM3UzJLN2J2dnhkc3VmaFkwejFVaXpob2lJVjBuckI4N3pmcXhsSzJGQ3lWTHBtdmVKdStUbEFqdTg1dngycDhvemxWREhQM09KeUJhOXdFYndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3OTMxNjYxCWZpbGU6Q0tIVUIgQWRtaW4gUHJvXzAuMC45X3g2NC1zZXR1cC5leGUKb1lOMC9Gc0FjSzRDend5WjEvQ01hQmFta1YwUUZsd2xKMno1R3J5NTF2N3BXQkVpeFdCQU0xMzNuNnZqOFNsMEdzdFhmNGl0TkdFZXNRVHBpS3lUQkE9PQo=",
-            "url": "https://github.com/ldqntkh/cyberking.adminapp-pro.tauri.release/releases/download/v0.0.9/CKHUB_Admin_Pro_0.0.9_x64-setup.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOW1UL1BoZWlSVFFmdzJtZEFzS1RVR3NQQWIyU3YweTkyaU1iZjNNWldDWmQ4NUE3a1dSODBnZmtnUXhSRmc4NEFpZDI4N05Hc1lKQTNpUUU1TXJicWxPVURSOGRJbndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA0NzYxCWZpbGU6Q0tIVUIgQWRtaW4gUHJvXzEuMC4wX3g2NC1zZXR1cC5leGUKbUVGdFVFQTF4enJhb3BpbXg1cW1veUpiTy93WXp0YmowdXIrWGRIbWFmTStzS05VckpDL3R4TmtTVXZ5VUZnMFFOeEM2T01lZTM1TE5iSnp2OHJJQ0E9PQo=",
+            "url": "https://github.com/ldqntkh/cyberking.adminapp-pro.tauri.release/releases/download/v1.0.0/CKHUB_Admin_Pro_1.0.0_x64-setup.exe"
         }
     }
 }
